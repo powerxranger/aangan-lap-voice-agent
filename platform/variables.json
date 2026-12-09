@@ -1,0 +1,45 @@
+{
+  "agent": {
+    "name": "aangan-lap-qualifier",
+    "description": "Aangan Capital LAP pre-approval qualification voice agent",
+    "model_provider": "openai",
+    "model": "gpt-4o",
+    "voice": "warm-female-indian-bilingual",
+    "language_to_speak_default": "English",
+    "interruption_sensitivity": "high",
+    "responsiveness": "medium"
+  },
+  "runtime_variables": {
+    "company_name": "Aangan Capital",
+    "customer_name": "",
+    "agent_name": "Riya",
+    "agent_gender": "female",
+    "current_date": "",
+    "current_day": "",
+    "current_time": "",
+    "language_to_speak": "English",
+    "additional_context_from_rag": "",
+    "conversation_history": "",
+    "customer_utterance": ""
+  },
+  "post_call_extraction": {
+    "property_type": "residential | commercial | industrial | agricultural | vacant_plot | under_construction | unknown",
+    "ownership": "sole | joint | not_owned | unknown",
+    "documents": "originals | not_available | with_bank | can_arrange | unknown",
+    "amount": "number | above_75L | unknown",
+    "occupation": "salaried | self_employed | retired | no_income | unknown",
+    "income_mode": "bank | cash | mixed | unknown",
+    "market_value": "number | unknown",
+    "tenure": "number | outside_range | unknown",
+    "outcome": "handoff | disqualify | transfer | callback | dnd | not_interested",
+    "callback_time": ""
+  },
+  "offer": {
+    "product": "Loan Against Property",
+    "max_amount_inr": 7500000,
+    "tenure_min_years": 3,
+    "tenure_max_years": 15,
+    "eligible_property_types": ["residential", "commercial", "industrial"],
+    "income_mode_required": "bank"
+  }
+}
