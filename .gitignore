@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local recordings (upload to Drive, don't commit binaries unless small)
+recordings/*.mp3
+recordings/*.wav
+recordings/*.m4a
+
+# Transcripts (commit text; ignore raw exports if huge)
+testing/transcripts/*.json
+
+# Node / Python scratch
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
+*.key
